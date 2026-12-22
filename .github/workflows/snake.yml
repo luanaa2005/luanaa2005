@@ -1,4 +1,4 @@
-name: generate spaceship
+name: generate spider web
 
 on:
   schedule:
@@ -22,11 +22,11 @@ jobs:
 
       - run: pip install requests
 
-      - name: generate spaceship SVG
+      - name: generate spider SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
-        run: python .github/scripts/generate_spaceship.py
+        run: python .github/scripts/generate_spider.py
 
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v4

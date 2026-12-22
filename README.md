@@ -1,168 +1,110 @@
-<div align="center">
+<!--
+  Sentido aranha funcionando: você abriu o código-fonte.
+  Se veio recrutar, o e-mail está logo abaixo, no resumo.
+  Se você é o Doutor Octopus: não, a bancada de microempuxo não está à venda.
+-->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080812,50:0d1540,100:1a2060&height=200&section=header&text=MAY%20THE%20CODE%20BE%20WITH%20YOU&fontSize=26&fontColor=FFD700&animation=fadeIn&fontAlignY=45&desc=Luana%20Carvalho%20de%20Almeida&descAlignY=63&descSize=14&descColor=87CEEB"/>
+<img width="100%" src="assets/banner.svg" alt="Banner em estilo HQ: Luana Carvalho de Almeida, software para sistemas físicos e aeroespaciais. Uma aranha lança teia em um nanossatélite sobre o skyline de Brasília."/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=luanaa2005&color=gold&style=flat-square&label=TRANSMISSIONS+RECEIVED)
-&nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/luanaa2005?label=Rebel+Alliance&style=flat-square&color=gold&labelColor=0d0d1a)](https://github.com/luanaa2005?tab=followers)
+## Resumo · identidade nada secreta
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&size=14&duration=2800&pause=900&color=FFD700&center=true&vCenter=true&width=560&lines=⚡+Embedded+Systems+Engineer;🎓+Tecnóloga+em+ADS+%7C+Eng.+de+Software;🗄️+Data+Engineer+%7C+Lab+Livre+%C3%97+Gov;🔬+Space+Systems+Laboratory+%7C+LaSE;🌌+Building+the+fleet+one+commit+at+a+time)](https://git.io/typing-svg)
+Sou **Luana Carvalho de Almeida**, pesquisadora e engenheira de software para sistemas físicos e aeroespaciais: controle embarcado, processamento de sinais e dados. Na UnB, automatizo a metrologia de uma bancada de microempuxo para nanossatélites no **LaSE** e construo pipelines de dados públicos no **Lab Livre**. Sou 1ª autora de dois trabalhos, apresentados no **IAC 2026** e no **XI ReLaCa Espacio**.
 
-</div>
+*Software engineer and researcher for physical and aerospace systems: embedded control, signal processing and data.*
 
----
+**E-mail:** [luana.comfort@gmail.com](mailto:luana.comfort@gmail.com)<br/>
+**Portfólio:** [luanaa2005.github.io](https://luanaa2005.github.io)<br/>
+**LinkedIn:** [luana-carvalho-de-almeida](https://linkedin.com/in/luana-carvalho-de-almeida-134877234)
 
-<div align="center"><i>"A long time ago, in a university far, far away..."</i></div>
+## Publicações · primeira página do Clarim Diário
 
-<br/>
+<img width="100%" src="assets/jornal.svg" alt="Primeira página do Clarim Diário. Manchete: Ela mede micronewtons: ameaça ou perigo? Segunda chamada: Ruído foge da bancada, filtro é o principal suspeito. O editor exige gráficos com barra de erro."/>
 
-Tecnóloga em Análise e Desenvolvimento de Sistemas e estudante de **Engenharia de Software**. **Engenheira de dados no Lab Livre** (pipelines para transparência governamental via GovHub-br) e pesquisadora de sistemas aeroespaciais no LaSE-UnB (automação metrológica de bancadas de microempuxo para nanosatélites). Background em controle embarcado de drones na EDRA-UnB (ROS2/PX4, controle de atitude). Quando não estou debugando filtros de Kalman, provavelmente estou escrevendo papers.
+O que o jornal deveria ter publicado:
 
-> 🌟 Apresentado no **IAC 2026** (Space Propulsion Symposium) &nbsp;·&nbsp; Palestrante no XI ReLaCa/AEB
+**[1] Integrated Software Architecture for Autonomous Metrology, Real-Time Signal Processing, and Anomaly Detection in Micro-Newton Thrust Stands**<br/>
+**1ª autora** · Apresentado no **IAC 2026** (77th International Astronautical Congress), Space Propulsion Symposium, Turquia
 
----
+**[2] Arquitetura de Software Integrada para Automação Metrológica e Tratamento de Ruídos em Bancadas de Microempuxo**<br/>
+**1ª autora** · **XI ReLaCa Espacio**, com apresentação oral
 
-## 🧬 JEDI IDENTIFICATION CARD
+## Experiência · amigona da vizinhança
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║              ≡  REBEL ALLIANCE  ·  JEDI REGISTRY  ≡         ║
-╠══════════════════════════════════════════════════════════════╣
-║  CODENAME  :  luanaa2005                                     ║
-║  CLASS     :  Tecnóloga em ADS  ·  Eng. de Software          ║
-║  RANK      :  Padawan → Knight  (em progresso)               ║
-║  SQUADS    :  LaSE · Lab Livre · EDRA-UnB                    ║
-║  TEMPLE    :  Universidade de Brasília  ·  Brasília, DF      ║
-╠══════════════════════════════════════════════════════════════╣
-║                   ≡  FORCE ATTRIBUTES  ≡                    ║
-╠══════════════════════════════════════════════════════════════╣
-║  Python        ██████████████░░░  88 / 100                  ║
-║  C / C++       ████████████░░░░░  78 / 100                  ║
-║  ROS2 / PX4    ████████████░░░░░  75 / 100                  ║
-║  Signal Proc.  ████████████░░░░░  78 / 100                  ║
-║  Research      █████████████░░░░  82 / 100                  ║
-╠══════════════════════════════════════════════════════════════╣
-║  STATUS:  🟢 ONLINE          MISSION: ACTIVE                 ║
-╚══════════════════════════════════════════════════════════════╝
-```
+### Pesquisadora em engenharia de software aeroespacial
+**LaSE, Laboratório de Sistemas Espaciais, UnB** · ago/2025 – atual
 
----
+Automação metrológica de bancada de microempuxo para nanossatélites, em Python: FFT, Butterworth de 5ª ordem, Kalman com gêmeo digital, incerteza conforme o GUM e relatórios PDF automáticos via Streamlit.
 
-## ⚔️ FORCE ARSENAL
+*O Kalman é o sentido aranha da bancada: estima o que vem antes de o sensor confirmar.*
 
-<div align="center">
+### Engenheira de dados
+**Lab Livre, UnB** · atual
 
-**— Languages & Frameworks —**
+Pipelines com Airflow, dbt e Docker no GovHub-br, com o Ministério da Igualdade Racial, para transparência governamental.
 
-[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)&nbsp;[![C](https://skillicons.dev/icons?i=c)](https://en.wikipedia.org/wiki/C_(programming_language))&nbsp;[![Cpp](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)&nbsp;[![ROS](https://skillicons.dev/icons?i=ros)](https://ros.org/)
+### Controle e sistemas embarcados
+**EDRA, robótica aérea, UnB** · mai/2025 – out/2026, em pausa
 
-**— Ship Systems & Tools —**
+Comecei como trainee líder. PID, controle de atitude e posição, simulação em Gazebo e integração ROS 2 + PX4 + Pixhawk.
 
-[![Linux](https://skillicons.dev/icons?i=linux)](https://www.linux.org/)&nbsp;[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)&nbsp;[![Docker](https://skillicons.dev/icons?i=docker)](https://docker.com/)&nbsp;[![Arduino](https://skillicons.dev/icons?i=arduino)](https://www.arduino.cc/)&nbsp;[![RaspberryPi](https://skillicons.dev/icons?i=raspberrypi)](https://www.raspberrypi.org/)
+## Projetos em destaque · trabalho de campo
 
-**— Research & Comms —**
+### [Balança de microempuxo](https://github.com/luanaa2005/Balanca-de-microempuxo-UnB)
+- **Problema:** em micronewtons, o ruído do sensor disputa espaço com a força que se quer medir.
+- **O que construí:** a cadeia de software que filtra o sinal, calcula a incerteza e gera o relatório. O repositório reúne os estudos de código da bancada.
+- **Stack:** Python, Streamlit
 
-[![LaTeX](https://skillicons.dev/icons?i=latex)](https://www.latex-project.org/)&nbsp;[![Matlab](https://skillicons.dev/icons?i=matlab)](https://www.mathworks.com/)&nbsp;[![VSCode](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
+### [GovHub-br: dados do Ministério da Igualdade Racial](https://github.com/GovHub-br/data-application-mir)
+- **Problema:** dados públicos fragmentados entre sistemas do governo federal.
+- **O que construí:** com a equipe do Lab Livre, pipelines que coletam, transformam e testam esses dados.
+- **Stack:** Python, SQL, Airflow, dbt, Docker
 
-</div>
+### [Controle e sistemas embarcados](https://github.com/luanaa2005/controle_e_sistemas_embarcados)
+- **Problema:** fazer um drone cumprir uma missão de forma autônoma.
+- **O que construí:** estudos de controle, lógica de missão e simulação do projeto trainee da EDRA.
+- **Stack:** Python, C++, ROS 2, PX4, Gazebo
 
----
+## Stack · lançadores de teia
 
-## 📊 STARSHIP DIAGNOSTICS
+| Cartucho | Ferramentas |
+| :-- | :-- |
+| **Voo e controle** | C, C++, ROS 2, PX4, Gazebo |
+| **Sinais e análise** | Python, MATLAB |
+| **Dados** | SQL, Airflow, dbt, Docker |
+| **Base e escrita** | Linux, Git, LaTeX |
 
-<div align="center">
+## Formação, monitoria e mentoria · história de origem
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=luanaa2005&show_icons=true&theme=dark&title_color=FFD700&icon_color=FFD700&text_color=87CEEB&bg_color=080812&border_color=FFD700&rank_icon=github&count_private=true"/>
-&nbsp;
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luanaa2005&layout=compact&theme=dark&title_color=FFD700&text_color=87CEEB&bg_color=080812&border_color=FFD700&langs_count=6"/>
+**Formação**
+- **Engenharia de Software**, UnB · ago/2024 – ago/2029, 5º semestre
+- **Tecnóloga em Análise e Desenvolvimento de Sistemas**, UCB · concluído em jan/2026
 
-</div>
+**Monitoria, UnB**
+- **Fundamentos de Arquitetura de Computadores** · ago/2026 – atual
+- **Estruturas de Dados 1** · mar – jul/2026
 
-<div align="center">
+**Mentoria**
+- **Techschool 2026**, GRACE ICMC-USP · fev – abr/2026
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=luanaa2005&theme=dark&ring=FFD700&fire=FF4500&currStreakLabel=FFD700&sideLabels=87CEEB&background=080812&border=FFD700&dates=87CEEB)](https://git.io/streak-stats)
+## Contribuições · um ano de teia
 
-</div>
-
----
-
-## 🚀 WARP TRAIL
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luanaa2005/luanaa2005/output/github-contribution-grid-spaceship-dark.svg"/>
-    <img alt="spaceship contribution graph" src="https://raw.githubusercontent.com/luanaa2005/luanaa2005/output/github-contribution-grid-spaceship.svg"/>
-  </picture>
-</div>
-
----
-
-## 🏅 ORDER MEDALS
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=luanaa2005&theme=darkhub&no-frame=true&row=1&column=6&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 🚀 ACTIVE MISSIONS
-
-<div align="center">
-
-[![govhub](https://github-readme-stats.vercel.app/api/pin/?username=GovHub-br&repo=data-application-mir&theme=dark&title_color=FFD700&icon_color=FFD700&text_color=87CEEB&bg_color=080812&border_color=FFD700)](https://github.com/GovHub-br/data-application-mir)
-[![lase](https://github-readme-stats.vercel.app/api/pin/?username=luanaa2005&repo=Balanca-de-microempuxo-UnB&theme=dark&title_color=FFD700&icon_color=FFD700&text_color=87CEEB&bg_color=080812&border_color=FFD700)](https://github.com/luanaa2005/Balanca-de-microempuxo-UnB)
-
-</div>
-
----
-
-## 📡 MISSION BRIEFING
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luanaa2005/luanaa2005/output/github-contribution-grid-spider-dark.svg"/>
+  <img width="100%" alt="Gráfico de contribuições do último ano: uma aranha caminha pelos dias com mais commits e tece uma teia sobre eles." src="https://raw.githubusercontent.com/luanaa2005/luanaa2005/output/github-contribution-grid-spider.svg"/>
+</picture>
 
 <details>
-<summary>⚠️ CLASSIFIED — Clique para descriptografar</summary>
+<summary>Não clique, é coisa do Mysterio</summary>
 <br/>
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║           TRANSMISSION: ACTIVE OPERATIONS LOG                ║
-╠══════════════════════════════════════════════════════════════╣
-║  [▶] LaSE-UnB   — Automação metrológica de bancada de        ║
-║                   microempuxo para nanosatélites             ║
-║                   IAC 2026 aceito · XI ReLaCa palestrante    ║
-║                                                              ║
-║  [▶] Lab Livre  — Engenheira de dados: DAGs Airflow + Docker ║
-║                   Pipelines p/ transparência governamental   ║
-║                   GovHub-br × Min. Igualdade Racial          ║
-║                                                              ║
-║  [▶] EDRA-UnB   — Controle embarcado de drone autônomo       ║
-║                   PID/attitude, ROS2 + PX4 + Pixhawk        ║
-╚══════════════════════════════════════════════════════════════╝
-```
+Eu avisei. Era fumaça, espelho e um sensor sem calibração. Tudo o que é real já estava visível lá em cima.
 
 </details>
 
 ---
 
-## 🌠 OPEN COMMS
-
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luli20052003@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luana-carvalho-de-almeida-134877234)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23FFD700.svg?style=for-the-badge&logo=firefox&logoColor=black)](https://luanaa2005.github.io)
-
-</div>
-
----
-
-<div align="center">
-
-*"Do. Or do not. There is no try."* — Mestre Yoda
-
-*...mas talvez um `git stash` primeiro* 🌙
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2060,50:0d1540,100:080812&height=120&section=footer"/>
+*Com grandes poderes vêm grandes responsabilidades.<br/>Com grandes medições, incerteza expandida (k = 2).*
 
 </div>
