@@ -22,11 +22,12 @@ Sou **Luana Carvalho de Almeida**, pesquisadora e engenheira de software para si
 
 O que o jornal deveria ter publicado:
 
-**[1] Integrated Software Architecture for Autonomous Metrology, Real-Time Signal Processing, and Anomaly Detection in Micro-Newton Thrust Stands**<br/>
-**1ª autora** · Apresentado no **IAC 2026** (77th International Astronautical Congress), Space Propulsion Symposium, Turquia
+**[Integrated Software Architecture for Autonomous Metrology, Real-Time Signal Processing, and Anomaly Detection in Micro-Newton Thrust Stands](https://dl.iafastro.directory/event/IAC-2026/paper/117249/)**
+<br>1ª autora · Anais do IAC 2026 · Antalya, Turquia
+<br>[Resumo gratuito (PDF)](https://iafastro.directory/iac/paper/id/117249/abstract-pdf/IAC-26,C4,IP,21,x117249.brief.pdf) · [Código](https://github.com/lase-unb/Integrated-Software-Architecture-for-Micro-Thrust-Balance)
 
-**[2] Arquitetura de Software Integrada para Automação Metrológica e Tratamento de Ruídos em Bancadas de Microempuxo**<br/>
-**1ª autora** · **XI ReLaCa Espacio**, com apresentação oral
+**Arquitetura de Software Integrada para Automação Metrológica e Tratamento de Ruídos em Bancadas de Microempuxo**
+<br>1ª autora · XI ReLaCa Espacio, com apresentação oral
 
 ## Experiência · amigona da vizinhança
 
@@ -49,10 +50,10 @@ Comecei como trainee líder. PID, controle de atitude e posição, simulação e
 
 ## Projetos em destaque · trabalho de campo
 
-### [Balança de microempuxo](https://github.com/luanaa2005/Balanca-de-microempuxo-UnB)
+### [Arquitetura de software para balança de microempuxo](https://github.com/lase-unb/Integrated-Software-Architecture-for-Micro-Thrust-Balance)
 - **Problema:** em micronewtons, o ruído do sensor disputa espaço com a força que se quer medir.
-- **O que construí:** a cadeia de software que filtra o sinal, calcula a incerteza e gera o relatório. O repositório reúne os estudos de código da bancada.
-- **Stack:** Python, Streamlit
+- **O que construímos:** em equipe no LaSE, o software do artigo do IAC 2026, que filtra o sinal, calcula a incerteza e gera o relatório PDF.
+- **Stack:** Python, MATLAB, Streamlit
 
 ### [GovHub-br: dados do Ministério da Igualdade Racial](https://github.com/GovHub-br/data-application-mir)
 - **Problema:** dados públicos fragmentados entre sistemas do governo federal.
